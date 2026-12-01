@@ -1,0 +1,146 @@
+{
+  "features": [
+    {
+      "id": "WALL_01",
+      "group": "structures",
+      "type": "wall",
+      "title": "Muralla Tartésica Ciclópea",
+      "desc": "Potente muralla con bastiones y talud de mampostería de influencia orientalizante (ss. VII-VI a.C.).",
+      "coords": [
+        [
+          37.4975,
+          -6.365
+        ],
+        [
+          37.4982,
+          -6.363
+        ],
+        [
+          37.4978,
+          -6.359
+        ],
+        [
+          37.4955,
+          -6.3575
+        ],
+        [
+          37.4935,
+          -6.3595
+        ],
+        [
+          37.493,
+          -6.3635
+        ],
+        [
+          37.4945,
+          -6.3665
+        ],
+        [
+          37.4975,
+          -6.365
+        ]
+      ],
+      "style": {
+        "color": "#cbd5e1",
+        "weight": 3,
+        "dashArray": "5, 5",
+        "fillColor": "#64748b",
+        "fillOpacity": 0.15
+      }
+    },
+    {
+      "id": "METALLURGY_ZONE",
+      "group": "structures",
+      "type": "metallurgy",
+      "title": "Sector Metalúrgico Noroccidental (Corte 3)",
+      "desc": "Área de hornos de fundición de cobre y copelación de plata. Máxima concentración de escorias y litargirio.",
+      "coords": [
+        [
+          37.4968,
+          -6.3655
+        ],
+        [
+          37.4978,
+          -6.3645
+        ],
+        [
+          37.4972,
+          -6.363
+        ],
+        [
+          37.4962,
+          -6.3642
+        ]
+      ],
+      "style": {
+        "color": "#b87333",
+        "weight": 2,
+        "fillColor": "#b87333",
+        "fillOpacity": 0.35
+      }
+    },
+    {
+      "id": "DOMESTIC_ZONE",
+      "group": "structures",
+      "type": "domestic",
+      "title": "Barrio Residencial y Talleres Secundarios",
+      "desc": "Manzanas de viviendas rectangulares aterrazadas con alta concentración de fósforo (P) y potasio (K).",
+      "coords": [
+        [
+          37.4955,
+          -6.3635
+        ],
+        [
+          37.4963,
+          -6.362
+        ],
+        [
+          37.4952,
+          -6.3605
+        ],
+        [
+          37.4945,
+          -6.3622
+        ]
+      ],
+      "style": {
+        "color": "#10b981",
+        "weight": 2,
+        "fillColor": "#10b981",
+        "fillOpacity": 0.25
+      }
+    },
+    {
+      "id": "PRISMA_IOI_01",
+      "group": "prisma",
+      "type": "prisma_fe",
+      "title": "Anomalía PRISMA IOI (Óxidos de Hierro / Escorial)",
+      "desc": "Fuerte absorción a 900 nm en sensor hiperespectral PRISMA VNIR, concordante con escoriales fayalíticos en superficie.",
+      "coords": [
+        [
+          37.4965,
+          -6.366
+        ],
+        [
+          37.498,
+          -6.364
+        ],
+        [
+          37.497,
+          -6.3625
+        ],
+        [
+          37.4955,
+          -6.3645
+        ]
+      ],
+      "style": {
+        "color": "#06b6d4",
+        "weight": 2,
+        "dashArray": "4, 4",
+        "fillColor": "#06b6d4",
+        "fillOpacity": 0.3
+      }
+    }
+  ]
+}

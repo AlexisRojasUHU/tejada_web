@@ -1,0 +1,22 @@
+{
+  "errors": [
+    {
+      "id": "ERR_1792154606_9012",
+      "timestamp": "2026-10-16T14:43:26.593416",
+      "source": "https://url-ficticia-prueba-fallo.org/doc.pdf",
+      "source_type": "url",
+      "payload": {
+        "type": "url",
+        "url": "https://url-ficticia-prueba-fallo.org/doc.pdf",
+        "category": "archaeology",
+        "tags": [
+          "#url_web",
+          "#patrimonio"
+        ]
+      },
+      "error_message": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "status": "failed",
+      "retry_count": 0
+    }
+  ]
+}

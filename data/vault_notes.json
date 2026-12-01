@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "id": "UE_304_HORNO_COBRE_PLATA",
+      "title": "Diario de Excavación · Campaña 2018 · Corte 3 (Sector Noroccidental)",
+      "campaign": 2018,
+      "corte": "Corte 3",
+      "stratigraphy": "UE 304 - Nivel de derrumbe de horno con toberas y litargirio",
+      "tags": [
+        "#metalurgia",
+        "#copelacion",
+        "#escoria_plata",
+        "#litargirio",
+        "#tartessos"
+      ],
+      "analitica": "Muestra #2101027 (Pb: 460.76 ppm, Cu: 37.95 ppm, Fe: 62502 ppm)",
+      "content": "En la esquina septentrional del Corte 3 se documenta una potente acumulación de escoria pesada de naturaleza silícea, acompañada de restos de tobera de arcilla vitrificada y pastillas de litargirio. La estructura se apoya en un zócalo de mampostería pizarrosa trabada con barro.\n\nLos resultados del ICP-OES confirman valores anómalos de plomo (>400 ppm) y cobre (>35 ppm), compatibles con procesos pirometalúrgicos de reducción y copelación tartésica para obtención de plata. La cronología cerámica asociada (ánforas R-1 y platos de barniz rojo fenicio) sitúa este horizonte a finales del siglo VII a.C."
+    },
+    {
+      "id": "PRISMA_HYPERSPECTRAL_TEJADA",
+      "title": "Calibración Teledetección PRISMA y Modelo PLSR",
+      "campaign": 2025,
+      "corte": "Superficie Oppidum",
+      "stratigraphy": "Cubo PRISMA L2D Radiance ATCOR-4 (30m GSD)",
+      "tags": [
+        "#prisma",
+        "#hiperespectral",
+        "#plsr",
+        "#oxidos_fe",
+        "#ioi"
+      ],
+      "analitica": "R² = 0.78 en estimación de Óxidos de Fe por PLSR multiespectral",
+      "content": "El sensor hiperespectral PRISMA (bandas VNIR-SWIR 400-2500 nm) fue calibrado contra las 223 muestras ICP-OES de superficie. La firma de absorción en 700-950 nm (Iron Oxides Index - IOI) muestra una alta correlación con la densidad de escoriales de fundición.\n\nEl modelo de regresión PLSR (Partial Least Squares Regression) con 5 componentes latentes reproduce la concentración de hierro y plomo con un error cuadrático medio inferior al 14%, validando la prospección no destructiva de escoriales soterrados."
+    },
+    {
+      "id": "TARTESSOS_POLIMETALISMO",
+      "title": "Firma Polimetálica y Redes Mineras de la Faja Pirítica",
+      "campaign": 2024,
+      "corte": "Corpus Analítico",
+      "stratigraphy": "Horizonte Orientalizante (ss. VII-VI a.C.)",
+      "tags": [
+        "#faja_piritica",
+        "#galena_argentifera",
+        "#riotinto",
+        "#aznalcollar"
+      ],
+      "analitica": "Correlación empírica: Pb-As r=0.70, Cu-Fe r=0.57",
+      "content": "El análisis bivariante revela que las muestras no proceden de arenas fluviales aluviales, sino de mineral de sulfuros masivos extraído en los distritos mineros de Riotinto y Aznalcóllar.\n\nTejada la Vieja actuó como oppidum fortificado de transformación y control del transporte hacia los puertos fenicios de Huelva y el bajo Guadalquivir, monopolizando el copelado y desplatado de la galena."
+    },
+    {
+      "id": "URBANISMO_ORGANICO",
+      "title": "Trama Urbana y Distribución Bio-Geoquímica (Fósforo y Potasio)",
+      "campaign": 2023,
+      "corte": "Sector Central y Meridional",
+      "stratigraphy": "Viviendas rectangulares y calles enlosadas",
+      "tags": [
+        "#urbanismo",
+        "#fosforo",
+        "#potasio",
+        "#cenizas",
+        "#habitabilidad"
+      ],
+      "analitica": "Picos de P > 1500 ppm y K > 18000 ppm",
+      "content": "A diferencia del sector noroccidental dominado por metales pesados tóxicos, el centro y sur del oppidum presenta firmas geoquímicas de hábitat humano continuado.\n\nLas altas concentraciones de fósforo derivan de residuos orgánicos domésticos y estiércol en recintos cerrados, mientras que el potasio refleja cenizas de madera empleadas en hogares domésticos para cocina y calefacción."
+    }
+  ]
+}
